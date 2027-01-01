@@ -40,6 +40,13 @@ Open `index.html` in your browser. That is enough to see every page.
 
 **To send the forms,** you also need PHP and a mail server. With PHP installed, run `php -S localhost:8000` in the folder and open http://localhost:8000. Then add your mail server's details in `bat/MailHandler.php`. Don't commit your password.
 
+| In `bat/MailHandler.php` | What to put |
+| :-- | :-- |
+| `$host` | Your mail server, such as `smtp.gmail.com` |
+| `$port` | Usually `587` |
+| `$username` | Your email address |
+| `$password` | Your mail password or app password |
+
 The login page is a design only: it doesn't check passwords, and there is no database.
 
 ## Credits
