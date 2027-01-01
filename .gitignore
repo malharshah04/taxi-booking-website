@@ -1,4 +1,4 @@
-.vscode/
-.idea/
+api/config.php
 .DS_Store
 Thumbs.db
+*.log
