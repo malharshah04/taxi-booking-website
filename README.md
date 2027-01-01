@@ -32,8 +32,8 @@ All are included in the repository, so there is nothing to install.
 ## Start the project
 
 ```bash
-git clone https://github.com/malharshah04/semester-1-mini-project.git
-cd semester-1-mini-project
+git clone https://github.com/malharshah04/taxi-booking-website.git
+cd taxi-booking-website
 ```
 
 Open `index.html` in your browser. That is enough to see every page.
