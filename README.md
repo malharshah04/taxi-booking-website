@@ -65,6 +65,8 @@ There is no database and no login. Rides are stored only in the visitor's browse
 
 ## Credits
 
+**Designed and built by [Malhar Shah](https://github.com/malharshah04).**
+
 Fonts: [Bungee](https://github.com/djrrb/Bungee) and [Hind](https://github.com/itfoundry/hind), both under the SIL Open Font License. Fares and distances are samples, not official rates.
 
 ---
